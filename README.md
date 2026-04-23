@@ -24,8 +24,6 @@ This project demonstrates linear regression analysis using Python. It includes e
 linear-regression-analysis/
 │── notebooks/
 │   └── linear_regression_analysis.ipynb
-│── docs/
-│   └── LRA_Subjective.pdf
 │── images/
 │── README.md
 │── requirements.txt
